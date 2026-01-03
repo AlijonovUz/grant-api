@@ -1,0 +1,135 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-01-03 10:48+0500\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: .\accounts\managers.py:8
+msgid "The email must be set"
+msgstr "Elektron pochta manzili sozlangan bo'lishi kerak"
+
+#: .\accounts\models.py:30 .\accounts\serializers.py:117
+#: .\accounts\serializers.py:125 .\accounts\serializers.py:133
+#, python-format
+msgid "Ensure this field has no more than %(limit_value)d characters."
+msgstr ""
+"Ushbu maydonda %(limit_value)d ta belgidan oshmasligiga ishonch hosil qiling."
+
+#: .\accounts\serializers.py:72
+msgid "Invalid phone number format"
+msgstr "Telefon raqami formati noto'g'ri"
+
+#: .\accounts\serializers.py:78
+msgid ""
+"First name must contain alphabetic characters only. No digits or symbols "
+"allowed."
+msgstr ""
+"Ism faqat alifbo belgilaridan iborat bo'lishi kerak. Raqamlar yoki "
+"belgilarga ruxsat berilmaydi."
+
+#: .\accounts\serializers.py:85
+msgid ""
+"Last name must contain alphabetic characters only. No digits or symbols "
+"allowed."
+msgstr ""
+"Familiya faqat alifbo belgilaridan iborat bo'lishi kerak. Raqamlar yoki "
+"belgilarga ruxsat berilmaydi."
+
+#: .\accounts\serializers.py:94 .\accounts\serializers.py:146
+msgid "The two password fields didn't match."
+msgstr "Ikki parol maydoni bir-biriga mos kelmadi."
+
+#: .\accounts\serializers.py:116 .\accounts\serializers.py:124
+#: .\accounts\serializers.py:132
+#, python-format
+msgid "Ensure this field has at least %(limit_value)d characters."
+msgstr "Ushbu maydon kamida %(limit_value)d belgidan iborat bo‘lishi kerak."
+
+#: .\accounts\serializers.py:140
+msgid "Old password is incorrect."
+msgstr "Eski parol noto'g'ri."
+
+#: .\accounts\serializers.py:150
+msgid "New password must be different from the old one."
+msgstr "Yangi parol eskisidan farq qilishi kerak."
+
+#: .\accounts\serializers.py:173
+msgid "Password successfully changed."
+msgstr "Parol muvaffaqiyatli o'zgartirildi."
+
+#: .\accounts\views.py:32
+msgid "User created successfully."
+msgstr "Foydalanuvchi muvaffaqiyatli yaratildi."
+
+#: .\grant\signals.py:21
+#, python-format
+msgid "New application for \"%(grant)s\""
+msgstr "\"%(grant)s\" granti uchun yangi ariza topshirildi"
+
+#: .\grant\signals.py:31
+#, python-format
+msgid ""
+"Your application for \"%(grant)s\" has been submitted and is under review"
+msgstr ""
+"\"%(grant)s\" granti uchun arizangiz qabul qilindi va ko‘rib chiqilmoqda"
+
+#: .\grant\views.py:46
+msgid "This application is already approved."
+msgstr "Ushbu ariza allaqachon tasdiqlangan."
+
+#: .\grant\views.py:55
+#, python-format
+msgid "Your application for \"%(grant)s\" was approved"
+msgstr "\"%(grant)s\" granti uchun topshirgan arizangiz tasdiqlandi"
+
+#: .\grant\views.py:68
+msgid "This application is already rejected."
+msgstr "Bu ariza allaqachon rad etilgan."
+
+#: .\grant\views.py:78
+#, python-format
+msgid "Your application for \"%(grant)s\" was rejected"
+msgstr "\"%(grant)s\" granti uchun topshirgan arizangiz rad etildi"
+
+#: .\grant\views.py:111
+#, python-format
+msgid "Documents were updated for \"%(grant)s\". Please review again."
+msgstr ""
+"\"%(grant)s\" granti bo‘yicha hujjatlar yangilandi. Iltimos, qayta ko‘rib "
+"chiqing."
+
+msgid "You have already applied for this grant."
+msgstr "Siz bu grantga allaqachon ariza topshirgansiz."
+
+msgid "This password is entirely numeric."
+msgstr "Bu parol butunlay raqamli."
+
+msgid "This password is too short. It must contain at least %(min_length)d "
+msgstr ""
+"Parol juda qisqa. Kamida %(min_length)d belgidan iborat bo'lishi kerak."
+
+msgid "This password is too common."
+msgstr "Bu parol juda oddiy."
+
+msgid "The password is too similar to the %(verbose_name)s."
+msgstr "Parol %(verbose_name)s ga juda o‘xshash."
+
+msgid "No active account found with the given credentials"
+msgstr "Berilgan ma'lumotlarga ega faol hisob topilmadi"
+
+msgid "Authentication credentials were not provided."
+msgstr "Autentifikatsiya ma'lumotlari taqdim etilmadi."
